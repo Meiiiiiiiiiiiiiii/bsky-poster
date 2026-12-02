@@ -15,7 +15,7 @@ def run():
     builder.link("https://ko-fi.com/metaruscarlet/commissions", "https://ko-fi.com/metaruscarlet/commissions")
 
     # 画像取得
-    prices_img = requests.get("https://storage.ko-fi.com/cdn/generated/ase8uhaewtvcq/2025-09-11_rest-a65e26ee8ce63adca67cc7cd6fe129e0-jf8atzez.jpg").content
+    prices_img = requests.get("https://storage.ko-fi.com/cdn/useruploads/display/d518beeb-2cda-4192-bef4-1f8ab183ba6b_pricesheetcommission.png").content
 
     # BlueSkyログイン
     client.login(username, password)
@@ -28,7 +28,7 @@ def run():
         external=models.AppBskyEmbedExternal.External(
             title="MetaruScarlet's Ko-fi Page",
             description="MetaruScarlet's commissions/adopts is OPEN!",
-            uri="https://www.youtube.com/watch?v=BY_XwvKogC8",
+            uri="https://ko-fi.com/metaruscarlet/commissions",
             thumb=priceblob.blob
         )
     )
